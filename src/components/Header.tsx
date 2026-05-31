@@ -138,5 +138,3 @@ function Badge({ count }: { count: number }) {
     </span>
   );
 }
-
-export { X, cn };
