@@ -9,7 +9,8 @@
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "start": "node server.js"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
@@ -84,5 +85,19 @@
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.56.1",
     "vite": "^7.3.1"
-  }
+  },
+  "version": "1.0.0",
+  "description": "یہ رہا آپ کے **Express Fashion Hub** پروجیکٹ کے لیے ایک professional `README.md` جو آپ سیدھا GitHub میں use کر سکتے ہیں 👇",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aashirashraf/express-fashion-hub.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/aashirashraf/express-fashion-hub/issues"
+  },
+  "homepage": "https://github.com/aashirashraf/express-fashion-hub#readme"
 }
