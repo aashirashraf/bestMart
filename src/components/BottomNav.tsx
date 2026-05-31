@@ -26,7 +26,8 @@ export function BottomNav() {
     <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-background/95 backdrop-blur-md md:hidden">
       <div className="grid grid-cols-5">
         {items.map((item) => {
-          const active = item.exact ? pathname === item.to : pathname.startsWith(item.to);
+          const exact = "exact" in item && item.exact;
+          const active = exact ? pathname === item.to : pathname.startsWith(item.to);
           const badge = badgeFor(item.to);
           return (
             <Link
