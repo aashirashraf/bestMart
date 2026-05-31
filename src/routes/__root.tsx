@@ -83,14 +83,22 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "Express — Premium Fashion, Delivered To Your Door" },
+      {
+        name: "description",
+        content:
+          "Express is an online fashion store for men's & women's clothing, shirts, trousers, bags and accessories. Cash on Delivery across Pakistan.",
+      },
+      { name: "author", content: "Express" },
+      { property: "og:title", content: "Express — Premium Fashion, Delivered To Your Door" },
+      {
+        property: "og:description",
+        content:
+          "Shop premium garments, bags and accessories at Express. Cash on Delivery available nationwide.",
+      },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:site", content: "@Express" },
     ],
     links: [
       {
